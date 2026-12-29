@@ -18,7 +18,6 @@ def translate(text, src, tgt):
     return "".join(part[0] for part in r.json()[0])
 
 st.title("Language Translation Tool")
-st.caption("Version 3")
 text = st.text_area("Enter text", max_chars=500)
 source = st.selectbox("From", list(langs))
 target = st.selectbox("To", list(langs), index=1)
